@@ -1,0 +1,92 @@
+.About{
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.about__img{
+    position: relative;
+}
+.logos__list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px 3px rgb(245, 243, 243);
+    padding: 5px 20px;
+    position: absolute;
+    top: 370px;
+    left: 110px;
+    i{
+        font-size: 18px;
+    }
+    button{
+        border: none;
+        color: var(--purple);
+        background-color: white;
+    }
+    .logos__item{
+        width: 38px;
+        height: 38px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .logos__item:hover{
+        background-color: var(--purple);
+        color: white;
+        border-radius: 4px;
+        cursor: pointer;
+        button{
+            color: white;
+            background-color: var(--purple);
+        }
+    }
+}
+.about__wrapper{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 0 0 5px 3px rgb(245, 243, 243);
+    border-radius: 8px;
+    .about__info{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 536px;
+        height: 248px;
+        h3{
+            font-size: 38px;
+            color: #132238;
+        }
+        p{
+            font-size: 18px;
+            color: #87909D;
+        }
+    }
+    .about__control{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 338px;
+    }
+    .about__btn1{
+        width: 132px;
+        height: 48px;
+        border-radius: 4px;
+        background-color: var(--purple);
+        border: none;
+        color: white;
+    }
+    .about__btn2{
+        width: 190px;
+        height: 48px;
+        border-radius: 4px;
+        border: 1px solid var(--purple);
+        color: var(--purple);
+        background-color: white;
+        i{
+            color: var(--purple);
+        }
+    }
+}

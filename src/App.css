@@ -1,0 +1,23 @@
+:root{
+    --purple: #A53DFF;
+    --textColor: #132238;
+    --boxShadow: rgb(245, 243, 243);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    scroll-behavior: smooth;
+}
+.container{
+    max-width: 1320px;
+    margin: 0 auto;
+}

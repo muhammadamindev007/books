@@ -1,0 +1,64 @@
+.Process{
+    padding-top: 60px;
+    padding-bottom: 30px;
+    background-color: #EDD8FF;
+}
+.process__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1{
+        color: #132238;
+        font-size: 48px;
+    }
+    .process__info{
+        color: #697484;
+        width: 529px;
+        height: 160px;
+    }
+    .process__list{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+        width: 700px;
+        .process__item{
+            width: 312px;
+            height: 276px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: column;
+            background-color: rgb(245, 243, 243);
+            padding: 40px 30px;
+            margin-top: 10px;  
+            cursor: pointer;
+        }
+        .process__item:hover{
+            transform: translateY(-4px);
+            span{
+                background-color: var(--purple);
+                color: white;  
+              }
+        }
+        span{
+            padding: 20px;
+            background-color: #EDD8FF;
+            border-radius: 6px;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--purple);
+            cursor: pointer;
+        }
+        span:hover{
+          background-color: var(--purple);
+          color: white;  
+        }
+        p{
+            color: #556070;
+        }
+    }
+}

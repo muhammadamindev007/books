@@ -24,7 +24,7 @@ function Header() {
             <Link className={location == '/portfolio'?'header__a active':'header__a'} to={'/portfolio'}>Portfolio</Link>
           </li>
           <li className="header__item">
-            <Link className={location == '/blog'?'header__a active':'header__a'} to={'/blog'}>Blog</Link>
+            <Link className={location == '/skills'?'header__a active':'header__a'} to={'/skills'}>Skills</Link>
           </li>
           <li className="header__item">
              <Link className={location == '/services'?'header__a active':'header__a'} to={'/services'}>Services</Link>

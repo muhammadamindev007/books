@@ -1,5 +1,5 @@
 .About{
-    padding-top: 30px;
+    margin-top: 120px;
     padding-bottom: 40px;
 }
 .about__img{
@@ -15,8 +15,8 @@
     box-shadow: 0 2px 6px 3px rgb(245, 243, 243);
     padding: 5px 20px;
     position: absolute;
-    top: 370px;
-    left: 110px;
+    top: 350px;
+    left: 60px;
     i{
         font-size: 18px;
     }

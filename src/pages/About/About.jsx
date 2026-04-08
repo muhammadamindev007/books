@@ -1,6 +1,6 @@
 import './About.css'
 import { useEffect, useState } from 'react'
-import aboutImg from '../../assets/img/home-img.png'
+import aboutImg from '../../assets/img/portfolio-img.png'
 import cv from '../../CV/cv.pdf'
 import { Link } from 'react-router-dom'
 
@@ -19,16 +19,16 @@ function About() {
         <div className="container">
           <div className="about__wrapper">
             <div className="about__img">
-              <img width={424} height={468} src={aboutImg} alt="" />
+              <img width={324} height={368} src={aboutImg} alt="" />
               <ul className="logos__list">
                   <li className="logos__item">
-                    <Link to={'https://www.instagram.com/muhammadamin29340/'}><button><i class="bi bi-instagram"></i></button></Link>
+                    <Link to={'https://www.instagram.com/muhammadamin29340/'}><button><i className="bi bi-instagram"></i></button></Link>
                   </li>
                   <li className="logos__item">
-                    <Link to={'https://www.linkedin.com/in/muhammadamin-hamidullayev-673020398/'}><button><i class="bi bi-linkedin"></i></button></Link>
+                    <Link to={'https://www.linkedin.com/in/muhammadamin-hamidullayev-673020398/'}><button><i className="bi bi-linkedin"></i></button></Link>
                   </li>
                   <li className="logos__item">
-                    <Link to={'https://web.telegram.org/a/'}><button><i class="bi bi-telegram"></i></button></Link>
+                    <Link to={'https://web.telegram.org/a/'}><button><i className="bi bi-telegram"></i></button></Link>
                   </li>
                 </ul>
             </div>
@@ -38,7 +38,7 @@ function About() {
               <p>I design and develop services for customers specializing creating stylish, modern websites, web services.</p>
               <div className="about__control">
                 <Link to={'/portfolio'}><button className='about__btn1'>My Project</button></Link>
-                <a href={cv} download={cv}><button className='about__btn2'><i class="bi bi-download"></i> Download CV</button></a>
+                <a href={cv} download={cv}><button className='about__btn2'><i className="bi bi-download"></i> Download CV</button></a>
               </div>
             </div>
           </div>

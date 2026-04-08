@@ -1,0 +1,43 @@
+.services__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    padding-bottom: 50px;
+    h1{
+        font-size: 48px;
+        color: #333333;
+    }
+    .sevices__info{
+        p{
+            color: #87909D;
+            font-size: 18px;
+            width: 529px;
+        }
+    }
+    .services__list{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .services__item{
+        margin-top: 20px;
+        width: 648px;
+        height: 176px;
+        padding: 32px;
+        border-radius: 6px;
+        box-shadow: 0 0 4px 3px rgba(243,243,243,235);
+        .item__text{
+           color: #787878; 
+           font-size: 16px;
+           padding-top: 10px;
+        }
+    }
+    .item__title{
+        font-size: 24px;
+        color: #132238;
+    }
+    .services__item:hover{
+        box-shadow: inset 3px 0px 0px 0px var(--purple);
+    }
+}

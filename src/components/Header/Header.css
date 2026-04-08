@@ -1,5 +1,12 @@
 .Header{
     box-shadow: 0 0 5px 3px rgb(245, 243, 243);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #FFFFFF;
 }
 
 .header__nav{

@@ -1,3 +1,7 @@
+.Portfolio{
+    margin-top: 60px;
+    padding-bottom: 40px;
+}
 .portfolio__header{
     display: flex;
     flex-direction: column;
@@ -63,6 +67,10 @@
           justify-content: space-evenly;
           align-items: center;  
           font-size: 16px;
+        }
+        button:hover{
+            background-color: var(--purple);
+            color: white;
         }
     }
 }

@@ -14,22 +14,22 @@ function Process() {
             <li className="process__item">
               <span><i class="bi bi-journal-text"></i></span>
               <h4>1. Reaseach</h4>
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quasi libero architecto odio reiciendis</p>
+              <p>I research people's needs according to what they really want </p>
             </li>
             <li className="process__item">
               <span><i class="bi bi-graph-up"></i></span>
               <h4>2. Analyze</h4>
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quasi libero architecto odio reiciendis</p>
+              <p>I analyze how to build UI/UX web interfaces based on their request</p>
             </li>
             <li className="process__item">
               <span><i class="bi bi-pencil"></i></span>
               <h4>3. Design</h4>
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quasi libero architecto odio reiciendis</p>
+              <p>I design websites using libraries. Such as, bootstrap, Tailwind CSS and  Ant design.</p>
             </li>
             <li className="process__item">
               <span><i class="bi bi-laptop"></i></span>
               <h4>4. Launch</h4>
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quasi libero architecto odio reiciendis</p>
+              <p>I make sure my websites are running smoothly and perfectly before I launch them.</p>
             </li>
           </ul>
         </div>

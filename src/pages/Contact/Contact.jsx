@@ -17,10 +17,10 @@ function Contact() {
     e.preventDefault()
 
     const text = `
-  Name: ${formData.name}
-  Email: ${formData.email}
-  Location: ${formData.location}
-  Budget: ${formData.budget}
+    Name: ${formData.name}
+    Email: ${formData.email}
+    Location: ${formData.location}
+    Budget: ${formData.budget}
     `
 
     await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
